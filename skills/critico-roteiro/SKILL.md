@@ -130,9 +130,10 @@ S1 Anti-invenção & preços (datados) · S2 Veredito 🏆⚠️⏭️ & honesti
 ## Loop-até-excelente · como iterar
 
 1. Roda o audit no artefato.
-2. **P0 presente** → corrige (é bloqueio objetivo) → re-roda.
+2. **P0 presente** → corrige (é bloqueio objetivo) → re-roda com `--diff`.
 3. **nota < limiar (32 roteiro / 16 scout) ou P1 aberto** → corrige, priorizando:
    - **a) metade mecânica primeiro** (D2·D3·D4·D5·D9): gaps objetivos e baratos — preço sem data, coord <4 casas, TRANSIT_MAP incompleto, campo faltando. É onde o número é confiável e o ganho é rápido.
    - **b) metade ⚖️ julgamento** (D1·D6·D7·D8·D10): abre o artefato e o checklist manual e **decide** — a prosa encanta? o veredito calibra pro perfil? Não persegue o número do regex; persegue a qualidade real.
 4. **nota ≥ limiar e P0=0** → APROVADO · confirma as dims ⚖️ no checklist · mostra a nota (com as 2 metades) na entrega.
-5. Máx ~3 rodadas automáticas; se não converge, o problema é de conteúdo (pesquisa/curadoria), não de formato — leva pro Tobia.
+5. **Pacote de conserto antes de cada rodada (D-253).** O conserto sai como pacote por estação (as 4 do `--suggest`), com **a nota estimada depois** de cada lote (/40 no roteiro, /20 no scout; acumulada, em ordem de ganho por esforço); nota abaixo do limiar sem conserto proposto é crítica incompleta. **Re-auditar só com `--diff <antes>.json` do lote aplicado**: re-rodar sem conserto novo devolve a mesma nota e gasta a rodada (regra: molde da crítica independente do Laboratório (_meta/templates/criterio-critica.md), seção «Pacote de conserto»).
+6. Máx ~3 rodadas automáticas, **cada uma com conserto novo aplicado**; pacote esgotado e nota parada, ou não converge, é problema de conteúdo (pesquisa/curadoria), não de formato — leva pro Tobia com o selo da nota que tem.
