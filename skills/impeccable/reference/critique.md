@@ -125,6 +125,16 @@ For each issue, tag with **P0-P3 severity** (see [Issue Severity below](#issue-s
 - **Fix**: What to do about it (be concrete)
 - **Suggested command**: Which command could address this (from: /impeccable adapt, /impeccable animate, /impeccable audit, /impeccable bolder, /impeccable clarify, /impeccable colorize, /impeccable critique, /impeccable delight, /impeccable distill, /impeccable document, /impeccable harden, /impeccable layout, /impeccable onboard, /impeccable optimize, /impeccable overdrive, /impeccable polish, /impeccable quieter, /impeccable shape, /impeccable typeset)
 
+#### Repair Package
+> *Rule: D-253, `_meta/templates/criterio-critica.md` § "Pacote de conserto".*
+
+After the Priority Issues, give the package: every issue with its concrete fix and the estimated score after it, **ordered by gain per effort** (most score for least work first). The score is cumulative, so the last row is the ceiling the package reaches. Same /40 scale as the Design Health Score; a score below 40 with no proposed fix is an incomplete critique.
+
+| # | Issue | Concrete fix (what to change, where) | Effort (S · M · L) | Score after (estimated, cumulative) |
+|---|---|---|---|---|
+| 1 | [P?] ... | ... | S | ??/40 |
+
+
 #### Persona Red Flags
 > *Consult the [Personas reference](#persona-based-design-testing) below.*
 
@@ -233,7 +243,7 @@ After presenting the summary, tell the user:
 
 > You can ask me to run these one at a time, all at once, or in any order you prefer.
 >
-> Re-run `/impeccable critique` after fixes to see your score improve.
+> Re-run `/impeccable critique` only after applying the Repair Package (or part of it): re-scoring with no new fix returns the same score and spends the round (D-253). Package exhausted and score flat: close with the score you have and move the rest to the backlog.
 
 ---
 
